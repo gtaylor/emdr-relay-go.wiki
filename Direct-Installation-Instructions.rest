@@ -1,0 +1,20 @@
+* Install Go_. If you are on Debian or Ubuntu, you can ``sudo apt-get intall golang``
+* Install a recent ZeroMQ_ 4.x.
+* Install uuid-dev, libtool, and mercurial (Debian/Ubuntu package names)
+* ``sudo go get github.com/pebbe/zmq4``
+* From within your ``emdr-relay-go`` dir: ``go build emdr-relay-go.go``
+* You should now be able to run the relay: ``./emdr-relay-go``
+* Before we can list you, your relay will need to be running under a process 
+  supervisor like Runit, supervisord, systemd, upstart, or something similar.
+* You'll also want to restart your relay process daily. Sometimes ZeroMQ gets
+  in a funk, or doesn't pick up an upstream DNS change.
+
+.. note:: You will need to send an email to gtaylor (at) gc-taylor (dot) 
+	com before your relay will be allowed to connect to both announcers
+	(primary AND secondary).
+
+.. _ZeroMQ: http://zeromq.org/
+.. _Go: http://golang.org/
+.. _EMDR: http://readthedocs.org/docs/eve-market-data-relay/
+.. _Docker: https://docs.docker.com/installation/#installation
+.. _Docker Hub repo: https://registry.hub.docker.com/u/gtaylor/emdr-relay-go/
