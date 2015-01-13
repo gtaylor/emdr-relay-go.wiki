@@ -9,9 +9,9 @@
 * You'll also want to restart your relay process daily. Sometimes ZeroMQ gets
   in a funk, or doesn't pick up an upstream DNS change.
 
-.. note:: You will need to send an email to gtaylor (at) gc-taylor (dot) 
-	com before your relay will be allowed to connect to both announcers
-	(primary AND secondary).
+**Note: You will need to send an email to gtaylor (at) gc-taylor (dot) 
+com before your relay will be allowed to connect to both announcers
+(primary AND secondary).**
 
 .. _ZeroMQ: http://zeromq.org/
 .. _Go: http://golang.org/
